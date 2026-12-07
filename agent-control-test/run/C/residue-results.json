@@ -1,0 +1,71 @@
+{
+  "method": "n=2^m k+r, k>=1. Propagate affine expression through shortcut T until parity is no longer fixed. Count classes with coefficient a<2^m and intercept b<=r, sufficient for strict descent for all k>=1. Conservative criterion; finite small n excluded from certificate but can be separately checked.",
+  "counts": [
+    {
+      "m": 2,
+      "covered": 3,
+      "total": 4
+    },
+    {
+      "m": 3,
+      "covered": 6,
+      "total": 8
+    },
+    {
+      "m": 4,
+      "covered": 13,
+      "total": 16
+    },
+    {
+      "m": 5,
+      "covered": 28,
+      "total": 32
+    },
+    {
+      "m": 6,
+      "covered": 56,
+      "total": 64
+    },
+    {
+      "m": 7,
+      "covered": 115,
+      "total": 128
+    },
+    {
+      "m": 8,
+      "covered": 237,
+      "total": 256
+    },
+    {
+      "m": 9,
+      "covered": 474,
+      "total": 512
+    },
+    {
+      "m": 10,
+      "covered": 960,
+      "total": 1024
+    },
+    {
+      "m": 11,
+      "covered": 1920,
+      "total": 2048
+    },
+    {
+      "m": 12,
+      "covered": 3870,
+      "total": 4096
+    },
+    {
+      "m": 13,
+      "covered": 7825,
+      "total": 8192
+    },
+    {
+      "m": 14,
+      "covered": 15650,
+      "total": 16384
+    }
+  ],
+  "gap": "Uncovered classes persist; no universal descent proof."
+}
