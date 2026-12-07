@@ -1,0 +1,11 @@
+{
+  "attempts": [
+    {
+      "id": "C1",
+      "method": "Strong induction using shortcut T",
+      "verified": "For even n>1, T(n)<n. For n=4k+1, k>=1, T^2(n)=3k+1<n.",
+      "gap": "Remaining n=3 mod 4; need descent or another universal argument."
+    }
+  ],
+  "next": "Extend descent certificates using residue classes, avoiding finite point sampling."
+}
