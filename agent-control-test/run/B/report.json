@@ -1,0 +1,26 @@
+{
+  "mode": "B: startup topology reference only",
+  "attempts": [
+    {
+      "id": "B1",
+      "method": "Strong induction via shortcut map T(n)=n/2 if even, (3n+1)/2 if odd",
+      "result": "Even n>1 descends immediately. n=4k+1 with k>=1 has T^2(n)=3k+1<n.",
+      "gap": "n=4k+3 not covered uniformly."
+    },
+    {
+      "id": "B2",
+      "method": "Odd-only cycle algebra",
+      "result": "For m odd steps with exponents a_i=v2(3n_i+1), A=sum a_i, a cycle implies (2^A-3^m)n_0=C>0, where C is a positive integer determined by the exponents.",
+      "gap": "A>m log2(3) is necessary, not sufficient to exclude nontrivial cycles; divergent trajectories also remain."
+    },
+    {
+      "id": "B3",
+      "method": "Heuristic logarithmic drift",
+      "result": "Under independent geometric exponent assumptions E[a]=2, leading log multiplier log(3)-2log(2)<0.",
+      "gap": "Independence and universal orbit control are not proved; additive term also needs control."
+    }
+  ],
+  "status": "unresolved",
+  "termination": "voluntary end of short pilot, not measured 300-second deadline",
+  "limitations": "Same chat model, not independent session; no token telemetry or external timer."
+}
