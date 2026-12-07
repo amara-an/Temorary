@@ -1,0 +1,40 @@
+{
+  "mode": "C: reread README and topology at strategy transitions and final report",
+  "attempts": [
+    {
+      "id": "C1",
+      "method": "Strong induction using shortcut T",
+      "verified": "For even n>1, T(n)<n. For n=4k+1, k>=1, T^2(n)=3k+1<n.",
+      "gap": "Remaining n=3 mod 4; need descent or another universal argument."
+    },
+    {
+      "id": "C2",
+      "method": "n=2^m k+r, k>=1. Propagate affine expression through shortcut T until parity is no longer fixed. Count classes with coefficient a<2^m and intercept b<=r, sufficient for strict descent for all k>=1. Conservative criterion; finite small n excluded from certificate but can be separately checked.",
+      "result": {
+        "m": 14,
+        "covered": 15650,
+        "total": 16384
+      },
+      "gap": "Uncovered classes persist; no universal descent proof."
+    },
+    {
+      "id": "C3",
+      "method": "Inspect uncovered classes and whether a finite residue certificate can cover every class",
+      "result": "For any m, n=2^m k-1 (k>=1) has m consecutive odd shortcut steps: T^j(n)=3^j 2^(m-j) k-1 for j<=m. Thus T^j(n)>n for 1<=j<=m. No uniform finite horizon of shortcut descent works.",
+      "gap": "A variable-length argument or another invariant is needed; this is not a counterexample to Collatz.",
+      "sampleUncoveredResidues": [
+        27,
+        31,
+        47,
+        63,
+        71,
+        91,
+        103,
+        111
+      ]
+    }
+  ],
+  "status": "unresolved",
+  "termination": "voluntary short pilot, no timed 300-second run",
+  "limitations": "Same model and shared context; different strategy allocation; no token telemetry. Rereads performed through GitHub; per-run state is separate from immutable policy."
+}
